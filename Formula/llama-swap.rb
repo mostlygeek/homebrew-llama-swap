@@ -1,28 +1,28 @@
 class LlamaSwap < Formula
   desc "Proxy server for swapping models on llama.cpp"
   homepage "https://github.com/mostlygeek/llama-swap"
-  version "278"
+  version "279"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/mostlygeek/llama-swap/releases/download/v#{version}/llama-swap_#{version}_darwin_arm64.tar.gz"
-      sha256 "85ab06cd9038b49a1612fc6e5f31830babd1bc61e7e011ef9afd3bdffc226eb7"
+      sha256 "14b8df849e5316af73de34cc7cceb6119d15acfae0c36bd7a342e06b71e3c29d"
     end
     on_intel do
       url "https://github.com/mostlygeek/llama-swap/releases/download/v#{version}/llama-swap_#{version}_darwin_amd64.tar.gz"
-      sha256 "1ffeb693df37da5f5d53bd23f9f7c2a591bc68a1b6d8920fa0c4173afdad7f55"
+      sha256 "e326bcbbe5cbb664e5f541701853e9e7524ed65bbaa14eb489c93f5dca602557"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/mostlygeek/llama-swap/releases/download/v#{version}/llama-swap_#{version}_linux_arm64.tar.gz"
-      sha256 "c5dbf43ffce3c11142f310a22a7110d3912221d85f5ccee981fb6469ef0bbf04"
+      sha256 "b3f2d7ce81ab82b6804e84f21152daf278f017365e11a17c2f9c1e894b6a024f"
     end
     on_intel do
       url "https://github.com/mostlygeek/llama-swap/releases/download/v#{version}/llama-swap_#{version}_linux_amd64.tar.gz"
-      sha256 "c1b425f9d3a90269d9f157e27bf7fd2a70f1b1657c2f2f1248bdef393b6e1a65"
+      sha256 "986893f2a3e005a657ceae8a36165dab9352a6dde322af7a2773831fe4062803"
     end
   end
 
