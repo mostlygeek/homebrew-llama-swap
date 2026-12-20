@@ -7,22 +7,22 @@ class LlamaSwap < Formula
   on_macos do
     on_arm do
       url "https://github.com/mostlygeek/llama-swap/releases/download/v#{version}/llama-swap_#{version}_darwin_arm64.tar.gz"
-      sha256 "2acccac9cdf4e7c257bdb0005055dba323f0cfb5b659e5f820253f99a580faf2"
+      sha256 "35285e5cfafb39cbe7d3f7e84d0e1115664e02dd95da15d697f834c400df117b"
     end
     on_intel do
       url "https://github.com/mostlygeek/llama-swap/releases/download/v#{version}/llama-swap_#{version}_darwin_amd64.tar.gz"
-      sha256 "4cc25ada19d3d9b5f9845e238048e174cda245f4585934a050808eb068c6d297"
+      sha256 "ad2df4730d650a0de7e67bf79ab5941bac653b126aaad7c0233127e78a267c3a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/mostlygeek/llama-swap/releases/download/v#{version}/llama-swap_#{version}_linux_arm64.tar.gz"
-      sha256 "cf8fb1ae3a1b47aeb83728d1e85206a8a9a1713231677a944456f8df628583d5"
+      sha256 "b8304ef36f20bd0e5f27582e4f9aa69f2a9e49eb1253d8117b8b5eb07648a457"
     end
     on_intel do
       url "https://github.com/mostlygeek/llama-swap/releases/download/v#{version}/llama-swap_#{version}_linux_amd64.tar.gz"
-      sha256 "e7d027ba6cdddb3d536f9dc8407a2d2719e413d08ec15bae9533cee9a7ab6541"
+      sha256 "2706b7be93cc235a2e78a166cef401bc019b1f8fd41d231e41fbd013acf2a38f"
     end
   end
 
